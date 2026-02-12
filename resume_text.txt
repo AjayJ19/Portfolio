@@ -1,0 +1,55 @@
+AJAY J 
+Chennai, Tamil Nadu, India | j.ajay1905@gmail.com | +91 9941655500 
+LinkedIn: linkedin.com/in/AjayJ19 | GitHub: github.com/AjayJ19 
+ 
+ 
+PROFESSIONAL EXPERIENCE 
+Amazon Web Services Intern: Brain O Vision | Remote (Feb 2025 - Present) 
+-​
+Managed AWS infrastructure using EC2, S3, IAM, and Lambda for scalable deployment. Optimized 
+serverless applications and automated hosting workflows. 
+App Development Intern: NSIC Technical Service Centre | Chennai (Jul 2024 - Aug 2024) 
+-​Developed mobile apps focusing on UI/UX, accessibility, and cross-platform performance with a startup team. 
+ AI & ML Engineer Intern: Iniram square pvt ltd | Kanyakumari (Dec 2025 - Mar 2026) 
+      -Developing and fine-tuning machine learning models used across the Admini bot ecosystem. Integrating AI                
+​
+capabilities with Admini Bot hardware and the Admini SaaS platform. 
+       
+ 
+ 
+EDUCATION 
+St. Joseph's Institute of Technology 
+B.Tech in Artificial Intelligence and Data Science (2023 - Present) 
+CGPA: 8.1 
+Sri Ahobila Math Oriental Higher Secondary School: 12th - 84.3% (2023) 
+ 
+TECHNICAL SKILLS 
+Programming: Python, Java, C, HTML, CSS JavaScript (ES6+) 
+Frameworks: React.js, Node.js, TensorFlow, Scikit-learn, Pandas, Matplotlib 
+Databases: MySQL, MongoDB 
+Cloud & DevOps: AWS (EC2, S3, Lambda), Git, Postman 
+Tools & UI/UX: VS Code, Jupyter Notebook, Figma, Canva 
+ 
+PROJECTS 
+AI Interview Bot (April 2025): Voice-Based Mock Interview Assistant 
+-​
+Developed an AI-powered interview bot using speech recognition, TTS, and resume parsing for 
+interactive simulations. 
+GitHub: https://github.com/AjayJ19/HireWise-AI 
+ShadowLens (August 2025): Real-Time AI Privacy Inspector for EdTech Platforms 
+-​Built a Chrome Extension + Flask backend that detects privacy risks using Google's Gemini API. 
+GitHub: https://github.com/AjayJ19/ShadowLens 
+Web3 Energy Trading Platform (March 2025): Blockchain & IoT Integration 
+-​Built a blockchain-based P2P energy trading platform with smart contracts and IoT data tracking. 
+GitHub: https://github.com/Aiot-ctrl/HackIndia-SPARK-1-2025-DREAMFORGE 
+ 
+CERTIFICATIONS 
+-​Crash Course on Python - Coursera 
+-​Foundations of Cloud Computing - NPTEL 
+-​Python for Data Science - NPTEL 
+-​Frontend Development - Coursera 
+-​Machine Learning Specialization - Coursera 
+-​Database Management System - NPTEL 
+ 
+INTERESTS 
+Freelancing, Learning New Skills, Keeping Up with Emerging Technologies, Exploring Innovative Tech Solutions 
